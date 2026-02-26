@@ -1,0 +1,10 @@
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+.cursor/
+data/
+!data/words.txt
+logs/
+*.db
